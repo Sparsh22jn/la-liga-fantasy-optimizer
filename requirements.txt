@@ -1,0 +1,32 @@
+# La Liga Fantasy Optimizer - Data Collection Requirements
+
+# Core Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Web Scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0  # Required for pandas.read_html()
+
+# Optional: Advanced Scraping (for JavaScript-heavy sites)
+# selenium>=4.15.0
+# webdriver-manager>=4.0.0
+
+# Optional: xG/xA Data
+# understat>=0.1.0
+
+# Optional: Player Name Matching
+# fuzzywuzzy>=0.18.0
+# python-Levenshtein>=0.21.0  # Speeds up fuzzywuzzy
+
+# Data Visualization (for EDA notebooks)
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Jupyter Notebook
+jupyter>=1.0.0
+ipykernel>=6.25.0
+
+# Utilities
+python-dateutil>=2.8.0

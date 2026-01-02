@@ -1,0 +1,401 @@
+player_id,player_name,age,nationality,team_name,position,appearances,minutes_played,rating,goals_total,goals_assists,shots_total,shots_on_target,passes_total,passes_key,passes_accuracy,tackles_total,duels_won,dribbles_success,yellow_cards,red_cards
+371912,Dani Rodríguez,20,Spain,Barcelona,Attacker,,,,,,,,,,,,,,,
+146,Álex Collado,26,Spain,Barcelona,Midfielder,,,,,,,,,,,,,,,
+161933,Nico González,23,Spain,Barcelona,Midfielder,,,,,,,,,,,,,,,
+336560,Álex Valle,21,Spain,Barcelona,Defender,,,,,,,,,,,,,,,
+336557,Aleix Garrido,21,Spain,Barcelona,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+336653,Ander Astralaga,21,Spain,Barcelona,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+391311,Á. Yaakobishvili,19,Hungary,Barcelona,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+2278,Marcos Alonso,35,Spain,Barcelona,Defender,5.0,251.0,7.06,0.0,,3.0,2.0,172.0,5.0,,5.0,16.0,3.0,0.0,0.0
+181421,A. Ezzalzouli,24,Morocco,Barcelona,Attacker,2.0,66.0,6.75,0.0,,4.0,1.0,26.0,2.0,,1.0,7.0,2.0,0.0,0.0
+396630,Pau Prim,19,Spain,Barcelona,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+2670,Íñigo Martínez,34,Spain,Barcelona,Defender,20.0,1290.0,7.035,0.0,0.0,5.0,1.0,1118.0,1.0,49.0,10.0,54.0,,5.0,0.0
+285909,Pablo Torre,22,Spain,Barcelona,Midfielder,0.0,0.0,6.682608,0.0,2.0,5.0,1.0,420.0,12.0,,5.0,32.0,6.0,0.0,0.0
+386859,Héctor Fort,19,Spain,Barcelona,Defender,24.0,330.0,6.685714,,2.0,1.0,,204.0,3.0,,6.0,10.0,3.0,0.0,0.0
+126,Iñaki Peña,26,Spain,Barcelona,Goalkeeper,35.0,900.0,6.61,,,,,251.0,,,,5.0,,0.0,0.0
+162473,Arnau Tenas,24,Spain,Barcelona,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+386828,Lamine Yamal,18,Spain,Barcelona,Attacker,38.0,2197.0,7.367567,5.0,5.0,44.0,21.0,1026.0,38.0,,61.0,185.0,70.0,3.0,0.0
+296667,Gavi,21,Spain,Barcelona,Midfielder,12.0,943.0,7.133333,1.0,1.0,8.0,4.0,527.0,11.0,40.0,39.0,87.0,12.0,5.0,0.0
+538,F. de Jong,28,Netherlands,Barcelona,Midfielder,21.0,1637.0,7.395,2.0,,5.0,4.0,1639.0,22.0,76.0,43.0,101.0,13.0,7.0,0.0
+329728,Marc Casadó,22,Spain,Barcelona,Midfielder,21.0,18.0,6.9,,,,,8.0,,,1.0,3.0,,0.0,0.0
+340626,Fermín,22,Spain,Barcelona,Midfielder,37.0,1451.0,6.92,8.0,0.0,42.0,25.0,606.0,18.0,,41.0,87.0,21.0,2.0,0.0
+18742,M. Doherty,33,Republic of Ireland,Atletico Madrid,Defender,,,,,,,,,,,,,,,
+324750,Carlos Martín,23,Spain,Atletico Madrid,Attacker,,,,,,,,,,,,,,,
+311773,S. Mouriño,23,Uruguay,Atletico Madrid,Defender,,,,,,,,,,,,,,,
+46,Vitolo,34,Spain,Atletico Madrid,Midfielder,,,,,,,,,,,,,,,
+52,Sergio Camello,24,Spain,Atletico Madrid,Attacker,,,,,,,,,,,,,,,
+55,Borja Garcés,26,Spain,Atletico Madrid,Attacker,,,,,,,,,,,,,,,
+58,Víctor Mollejo,24,Spain,Atletico Madrid,Attacker,,,,,,,,,,,,,,,
+1165,Matheus Cunha,26,Brazil,Atletico Madrid,Attacker,,,,,,,,,,,,,,,
+451311,Rayane Belaid,19,Spain,Atletico Madrid,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+10322,Marcos Paulo,24,Portugal,Atletico Madrid,Attacker,,,,,,,,,,,,,,,
+185308,Mini,26,Spain,Atletico Madrid,Midfielder,,,,,,,,,,,,,,,
+336685,Javier Boñar,20,Spain,Atletico Madrid,Defender,,,,,,,,,,,,,,,
+315604,Alejandro Iturbe,22,Spain,Atletico Madrid,Goalkeeper,,,,,,,,,,,,,,,
+287177,Adrián Corral,22,Spain,Atletico Madrid,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+386849,A. Raihani,21,Morocco,Atletico Madrid,Attacker,1.0,9.0,6.3,0.0,,,,,,,,1.0,,0.0,0.0
+386869,Dani MartÃ­nez,21,Spain,Atletico Madrid,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+313548,Alberto Moreno,23,Spain,Atletico Madrid,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+333379,Antonio Gomis,22,Spain,Atletico Madrid,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+162138,Marco Moreno,24,Spain,Atletico Madrid,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+386850,Adrián Niño Heredia,21,Spain,Atletico Madrid,Attacker,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+182588,Juan Artola,25,Spain,Athletic Club,Attacker,,,,,,,,,,,,,,,
+182627,Alex Petxarroman,28,Spain,Athletic Club,Defender,,,,,,,,,,,,,,,
+286593,Nico Serrano,22,Spain,Athletic Club,Attacker,,,,,,,,,,,,,,,
+336998,A. Boiro,23,Senegal,Athletic Club,Defender,,,,,,,,,,,,,,,
+47282,Raúl García,38,Spain,Athletic Club,Midfielder,20.0,402.0,6.53,1.0,0.0,6.0,1.0,130.0,,,9.0,48.0,2.0,4.0,0.0
+47275,De Marcos,36,Spain,Athletic Club,Defender,28.0,2263.0,7.057142,1.0,5.0,4.0,2.0,1172.0,21.0,,57.0,89.0,7.0,5.0,0.0
+440413,Aingeru Olabarrieta,20,Spain,Athletic Club,Attacker,1.0,8.0,6.2,0.0,0.0,,,3.0,,,,,,0.0,0.0
+104853,Asier Villalibre,28,Spain,Athletic Club,Attacker,18.0,503.0,6.65,2.0,1.0,12.0,6.0,122.0,9.0,,2.0,38.0,4.0,0.0,0.0
+182563,Jon Morcillo,27,Spain,Athletic Club,Attacker,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+179153,Javi Martón,26,Spain,Athletic Club,Attacker,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+47286,Peru Nolaskoain,27,Spain,Athletic Club,Midfielder,2.0,8.0,6.7,0.0,,,,8.0,,,1.0,3.0,,0.0,0.0
+182641,Imanol García de Albéniz,25,Spain,Athletic Club,Defender,9.0,523.0,6.655555,0.0,0.0,,,260.0,2.0,,7.0,23.0,4.0,2.0,0.0
+47281,Dani García,35,Spain,Athletic Club,Midfielder,28.0,742.0,6.635294,1.0,0.0,6.0,3.0,330.0,2.0,,17.0,34.0,3.0,4.0,0.0
+313025,Hugo Rincón,22,Spain,Athletic Club,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+182639,Unai Vencedor,25,Spain,Athletic Club,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+183848,Julen Agirrezabala,25,Spain,Athletic Club,Goalkeeper,38.0,236.0,6.85,,0.0,,,80.0,,,,1.0,,0.0,0.0
+47294,I. Williams,31,Ghana,Athletic Club,Attacker,34.0,2855.0,7.32647,12.0,3.0,75.0,43.0,856.0,44.0,,24.0,149.0,48.0,4.0,0.0
+183799,Nico Williams,23,Spain,Athletic Club,Attacker,31.0,2281.0,7.1,5.0,11.0,38.0,19.0,661.0,47.0,,31.0,160.0,84.0,6.0,1.0
+47291,Gorka Guruzeta,29,Spain,Athletic Club,Attacker,32.0,2240.0,7.1625,14.0,5.0,46.0,31.0,601.0,27.0,,34.0,146.0,19.0,2.0,0.0
+288525,Malcom Adu,24,Spain,Athletic Club,Attacker,12.0,257.0,6.675,0.0,,2.0,,93.0,1.0,,8.0,36.0,15.0,2.0,0.0
+47080,Jorge Sáenz,29,Spain,Valencia,Defender,,,,,,,,,,,,,,,
+274,E. Cavani,38,Uruguay,Valencia,Attacker,,,,,,,,,,,,,,,
+162106,Y. Musah,23,USA,Valencia,Midfielder,,,,,,,,,,,,,,,
+364415,Jesús Santiago,21,Spain,Valencia,Midfielder,,,,,,,,,,,,,,,
+333369,Joselu,21,Spain,Valencia,Attacker,,,,,,,,,,,,,,,
+297743,Javier Navarro Girona,21,Spain,Valencia,Midfielder,,,,,,,,,,,,,,,
+406266,A. Fadal,21,Ghana,Valencia,Midfielder,,,,,,,,,,,,,,,
+364414,Mario Domínguez,21,Spain,Valencia,Attacker,3.0,22.0,6.6,0.0,,3.0,1.0,4.0,,,,,,0.0,0.0
+196290,Marco Camus,24,Spain,Valencia,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+911,Jaume Doménech,35,Spain,Valencia,Goalkeeper,2.0,79.0,7.3,0.0,,,,29.0,,,,1.0,,0.0,0.0
+122233,Marcos André,29,Brazil,Valencia,Attacker,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+8587,S. Amallah,29,Morocco,Valencia,Midfielder,20.0,597.0,6.621052,0.0,1.0,8.0,5.0,159.0,4.0,,17.0,69.0,17.0,4.0,0.0
+348326,Martín Tejón,21,Spain,Valencia,Attacker,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+401983,Vicent Abril,20,Spain,Valencia,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+161875,Hugo González,22,Spain,Valencia,Midfielder,9.0,79.0,6.557142,0.0,1.0,,,30.0,4.0,,2.0,5.0,,0.0,0.0
+915,Gabriel Paulista,35,Brazil,Valencia,Defender,18.0,1400.0,6.82,0.0,0.0,1.0,1.0,273.0,2.0,48.0,7.0,20.0,,5.0,0.0
+162931,Fran Pérez,23,Spain,Valencia,Midfielder,32.0,2069.0,6.6125,1.0,4.0,13.0,2.0,529.0,19.0,,30.0,98.0,40.0,4.0,0.0
+270516,Peter,23,Spain,Valencia,Attacker,15.0,644.0,6.666666,0.0,0.0,14.0,6.0,136.0,7.0,,5.0,39.0,13.0,1.0,0.0
+8493,R. Yaremchuk,30,Ukraine,Valencia,Attacker,25.0,925.0,6.534782,3.0,0.0,16.0,9.0,202.0,5.0,,5.0,48.0,5.0,2.0,0.0
+288074,Alberto Marí,24,Spain,Valencia,Attacker,22.0,299.0,6.553333,1.0,1.0,5.0,3.0,59.0,6.0,,4.0,21.0,3.0,0.0,0.0
+83,A. Danjuma,28,Netherlands,Villarreal,Attacker,,,,,,,,,,,,,,,
+1700,Iván Martín,26,Spain,Villarreal,Midfielder,,,,,,,,,,,,,,,
+1699,Iborra,37,Spain,Villarreal,Midfielder,,,,,,,,,,,,,,,
+64268,J. Mojica,33,Colombia,Villarreal,Defender,,,,,,,,,,,,,,,
+1696,S. Chukwueze,26,Nigeria,Villarreal,Attacker,,,,,,,,,,,,,,,
+157988,Sergio Carreira,25,Spain,Villarreal,Defender,,,,,,,,,,,,,,,
+184362,Dani Tasende,25,Spain,Villarreal,Defender,,,,,,,,,,,,,,,
+184196,Carlo Adriano,24,Spain,Villarreal,Midfielder,,,,,,,,,,,,,,,
+361343,VÃ­ctor Moreno,20,Spain,Villarreal,Midfielder,,,,,,,,,,,,,,,
+184194,Álex Forés,24,Spain,Villarreal,Attacker,,,,,,,,,,,,,,,
+182685,Diego Collado,24,Spain,Villarreal,Attacker,,,,,,,,,,,,,,,
+391131,Reque,21,Spain,Villarreal,Midfielder,,,,,,,,,,,,,,,
+336637,Espigares,21,Spain,Villarreal,Defender,,,,,,,,,,,,,,,
+47529,Miguel Ángel Morro,25,Spain,Villarreal,Goalkeeper,,,,,,,,,,,,,,,
+455356,Daniel Budesca,19,Spain,Villarreal,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+188571,Abraham del Moral,24,Spain,Villarreal,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+290482,Jorge Pascual,22,Spain,Villarreal,Attacker,1.0,13.0,6.7,0.0,,,,5.0,,,,1.0,1.0,0.0,0.0
+1705,Manu Trigueros,34,Spain,Villarreal,Midfielder,14.0,298.0,6.638461,0.0,0.0,6.0,3.0,160.0,5.0,,8.0,15.0,,0.0,0.0
+1461,Denis Suárez,31,Spain,Villarreal,Midfielder,4.0,131.0,6.65,0.0,,,,89.0,3.0,,,7.0,5.0,0.0,0.0
+18794,Kiko Femenía,34,Spain,Villarreal,Defender,23.0,1580.0,6.813043,0.0,0.0,1.0,,937.0,7.0,,34.0,53.0,6.0,7.0,0.0
+182496,Joel del Pino,28,Spain,Las Palmas,Attacker,,,,,,,,,,,,,,,
+182515,Claudio,25,Spain,Las Palmas,Attacker,,,,,,,,,,,,,,,
+47351,Álex Domínguez,27,Spain,Las Palmas,Goalkeeper,,,,,,,,,,,,,,,
+131529,Enrique Clemente,26,Spain,Las Palmas,Defender,,,,,,,,,,,,,,,
+330361,Ale García,22,Spain,Las Palmas,Midfielder,,,,,,,,,,,,,,,
+287388,Isaac,24,Spain,Las Palmas,Defender,,,,,,,,,,,,,,,
+287387,Javier Cendón,22,Spain,Las Palmas,Goalkeeper,,,,,,,,,,,,,,,
+186160,Cristian Abreu,25,Spain,Las Palmas,Defender,,,,,,,,,,,,,,,
+380234,Ale Palanca,22,Spain,Las Palmas,Defender,,,,,,,,,,,,,,,
+185943,Julen Pérez,25,Spain,Las Palmas,Midfielder,,,,,,,,,,,,,,,
+287612,Joaquín,25,Spain,Las Palmas,Midfielder,,,,,,,,,,,,,,,
+182545,Unai Veiga,27,Spain,Las Palmas,Midfielder,,,,,,,,,,,,,,,
+392893,Déo Gracias Maurile Gloire Bassinga,20,Congo,Las Palmas,Attacker,,,,,,,,,,,,,,,
+308423,Yadam,23,Spain,Las Palmas,Midfielder,,,,,,,,,,,,,,,
+453885,A. Bassinga,20,Côte d'Ivoire,Las Palmas,Midfielder,,,,,,,,,,,,,,,
+208133,Gabriel Palmero,23,Spain,Las Palmas,Defender,,,,,,,,,,,,,,,
+104855,Óscar Pinchi,29,Spain,Las Palmas,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+47111,Benito Ramírez,30,Spain,Las Palmas,Midfielder,20.0,368.0,6.6,1.0,1.0,7.0,3.0,151.0,2.0,,5.0,13.0,2.0,0.0,0.0
+338750,Pau Ferrer,22,Spain,Las Palmas,Attacker,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+47393,Marc Cardona,30,Spain,Las Palmas,Attacker,26.0,724.0,6.828,4.0,1.0,20.0,11.0,222.0,8.0,,9.0,51.0,14.0,4.0,0.0
+25345,K. Rekik,31,Netherlands,Sevilla,Defender,,,,,,,,,,,,,,,
+188445,Luismi Cruz,24,Spain,Sevilla,Attacker,,,,,,,,,,,,,,,
+111,Rony Lopes,30,Portugal,Sevilla,Attacker,,,,,,,,,,,,,,,
+195923,José Ángel Carmona,23,Spain,Sevilla,Defender,,,,,,,,,,,,,,,
+119235,Pedro Ortiz,25,Spain,Sevilla,Midfielder,,,,,,,,,,,,,,,
+192032,Iván Romero,24,Spain,Sevilla,Attacker,,,,,,,,,,,,,,,
+2852,L. Augustinsson,31,Sweden,Sevilla,Defender,,,,,,,,,,,,,,,
+15,T. Delaney,34,Denmark,Sevilla,Midfielder,,,,,,,,,,,,,,,
+2723,O. Idrissi,29,Morocco,Sevilla,Attacker,,,,,,,,,,,,,,,
+163630,Alfonso Pastor,25,Spain,Sevilla,Goalkeeper,,,,,,,,,,,,,,,
+341453,Oso,22,Spain,Sevilla,Defender,,,,,,,,,,,,,,,
+286271,Israel,22,Spain,Sevilla,Attacker,,,,,,,,,,,,,,,
+360411,Alberto Collado López,20,Spain,Sevilla,Midfielder,,,,,,,,,,,,,,,
+285290,Miguel Capi,24,Spain,Sevilla,Attacker,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+386270,Ibrahima Sow,18,Senegal,Sevilla,Attacker,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+47416,Óscar Rodríguez,27,Spain,Sevilla,Midfielder,0.0,0.0,6.85,0.0,1.0,24.0,10.0,421.0,21.0,,24.0,63.0,14.0,0.0,0.0
+329729,Lulo Dasilva,23,Spain,Sevilla,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+335037,Diego Hormigo,22,Spain,Sevilla,Defender,1.0,36.0,6.7,0.0,,,,9.0,,,,1.0,1.0,0.0,0.0
+331330,Matías Árbol,23,Spain,Sevilla,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+162531,Xavi Sintes,24,Spain,Sevilla,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+47426,Rubén Blanco,30,Spain,Celta Vigo,Goalkeeper,,,,,,,,,,,,,,,
+119213,Alfon González,26,Spain,Celta Vigo,Attacker,,,,,,,,,,,,,,,
+934,Santi Mina,28,Spain,Celta Vigo,Attacker,,,,,,,,,,,,,,,
+157988,Sergio Carreira,25,Spain,Celta Vigo,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+284057,Joel López,23,Spain,Celta Vigo,Defender,,,,,,,,,,,,,,,
+162605,Javi Domínguez,24,Spain,Celta Vigo,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+286795,César Fernández,21,Spain,Celta Vigo,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+286623,Coke Carrillo,23,Spain,Celta Vigo,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+47434,Kevin Vázquez,32,Spain,Celta Vigo,Defender,12.0,706.0,6.558333,0.0,0.0,2.0,1.0,314.0,3.0,,15.0,38.0,3.0,3.0,0.0
+162034,Carlos Dotor,24,Spain,Celta Vigo,Midfielder,17.0,702.0,6.585714,0.0,0.0,3.0,,335.0,1.0,,14.0,32.0,3.0,2.0,0.0
+2433,R. Tapia,30,Peru,Celta Vigo,Midfielder,30.0,1347.0,7.0,,0.0,15.0,1.0,699.0,7.0,,41.0,136.0,26.0,5.0,1.0
+64309,Manu Sánchez,25,Spain,Celta Vigo,Defender,37.0,1786.0,6.788,,5.0,4.0,2.0,639.0,20.0,,53.0,79.0,11.0,3.0,0.0
+304383,T. Allende,26,Argentina,Celta Vigo,Attacker,10.0,330.0,6.49,1.0,0.0,6.0,2.0,88.0,2.0,,6.0,17.0,3.0,1.0,0.0
+286796,Damián Rodríguez,22,Spain,Celta Vigo,Midfielder,9.0,257.0,6.9,,2.0,1.0,,204.0,6.0,,5.0,6.0,,1.0,0.0
+313651,Hugo Sotelo,22,Spain,Celta Vigo,Midfielder,37.0,727.0,6.80625,,1.0,6.0,1.0,554.0,15.0,,20.0,34.0,9.0,1.0,0.0
+570,F. Cervi,31,Argentina,Celta Vigo,Midfielder,29.0,562.0,6.823529,,1.0,5.0,1.0,240.0,10.0,,25.0,50.0,,2.0,0.0
+47435,Fran Beltrán,26,Spain,Celta Vigo,Midfielder,38.0,2444.0,6.721875,,0.0,11.0,3.0,1341.0,18.0,,56.0,98.0,12.0,2.0,0.0
+269163,W. Swedberg,21,Sweden,Celta Vigo,Midfielder,31.0,449.0,6.764285,5.0,0.0,10.0,6.0,104.0,3.0,,9.0,32.0,7.0,1.0,0.0
+329720,Hugo Álvarez,22,Spain,Celta Vigo,Midfielder,15.0,781.0,7.133333,1.0,1.0,8.0,4.0,371.0,19.0,,14.0,44.0,16.0,1.0,0.0
+162712,Óscar Mingueza,26,Spain,Celta Vigo,Defender,38.0,3002.0,7.015789,2.0,2.0,23.0,13.0,1571.0,50.0,,62.0,159.0,37.0,4.0,0.0
+162028,Juanmi Latasa,24,Spain,Real Madrid,Attacker,,,,,,,,,,,,,,,
+10166,Reinier,23,Brazil,Real Madrid,Midfielder,,,,,,,,,,,,,,,
+336706,Marvel,22,Spain,Real Madrid,Defender,,,,,,,,,,,,,,,
+334575,Diego Piñeiro,21,Spain,Real Madrid,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+206260,Lucas Cañizares,23,Spain,Real Madrid,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+162547,T. Zidane,23,France,Real Madrid,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+237174,Álvaro Carrillo,23,Spain,Real Madrid,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+330438,Edgar Pujol,21,Spain,Real Madrid,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+189997,Mario de Luis,23,Spain,Real Madrid,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+343205,Mario Martín,21,Spain,Real Madrid,Midfielder,5.0,16.0,6.8,,0.0,,,15.0,,,5.0,6.0,,0.0,0.0
+343202,Á. Rodríguez,21,Uruguay,Real Madrid,Attacker,1.0,0.0,,0.0,,,,,,,,2.0,2.0,0.0,0.0
+336711,Gonzalo García,21,Spain,Real Madrid,Attacker,6.0,21.0,6.6,,,1.0,1.0,7.0,,,,1.0,,0.0,0.0
+1271,A. Tchouaméni,25,France,Real Madrid,Midfielder,28.0,1991.0,7.185185,3.0,1.0,15.0,7.0,1492.0,11.0,50.0,37.0,116.0,6.0,7.0,0.0
+291964,A. Güler,20,Türkiye,Real Madrid,Midfielder,21.0,390.0,7.23,6.0,0.0,10.0,6.0,203.0,2.0,,6.0,25.0,11.0,1.0,0.0
+2207,E. Camavinga,23,France,Real Madrid,Midfielder,31.0,1824.0,7.193548,,2.0,12.0,7.0,1297.0,20.0,,78.0,200.0,36.0,9.0,0.0
+756,F. Valverde,27,Uruguay,Real Madrid,Midfielder,37.0,2911.0,7.386486,2.0,7.0,42.0,19.0,2073.0,49.0,51.0,47.0,105.0,22.0,2.0,0.0
+653,F. Mendy,30,France,Real Madrid,Defender,28.0,1734.0,6.891304,,0.0,3.0,2.0,1134.0,11.0,46.0,15.0,49.0,13.0,5.0,0.0
+736,Fran García,26,Spain,Real Madrid,Defender,25.0,1395.0,6.933333,1.0,5.0,8.0,1.0,810.0,16.0,,25.0,56.0,8.0,2.0,0.0
+47400,A. Lunin,26,Ukraine,Real Madrid,Goalkeeper,21.0,1890.0,7.15238,0.0,0.0,,,569.0,1.0,,,11.0,,2.0,0.0
+396475,Fran González,20,Spain,Real Madrid,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+32871,T. Hara,26,Japan,Alaves,Attacker,,,,,,,,,,,,,,,
+18895,F. Lejeune,34,France,Alaves,Defender,,,,,,,,,,,,,,,
+47357,Laguardia,34,Spain,Alaves,Defender,,,,,,,,,,,,,,,
+305970,José de León,21,Spain,Alaves,Attacker,,,,,,,,,,,,,,,
+46743,Salva Sevilla,40,Spain,Alaves,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+297973,Selu Diallo,22,Spain,Alaves,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+401419,Ander Sánchez,21,Spain,Alaves,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+442058,Álvaro García,20,Spain,Alaves,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+403241,Gaizka García,20,Spain,Alaves,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+8518,M. Sylla,31,Senegal,Alaves,Attacker,2.0,16.0,6.45,0.0,,,,7.0,,,,5.0,,0.0,0.0
+47494,Miguel de la Fuente,26,Spain,Alaves,Attacker,3.0,65.0,6.366666,0.0,,2.0,1.0,15.0,,,,4.0,,0.0,0.0
+313562,Eneko Ortiz,22,Spain,Alaves,Defender,1.0,13.0,6.2,0.0,0.0,,,1.0,,,,,,0.0,0.0
+192011,Joseda Álvarez,24,Spain,Alaves,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+438131,Egoitz Muñoz,21,Spain,Alaves,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+163060,A. Giménez,25,Argentina,Alaves,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+107217,Xeber Alkain,28,Spain,Alaves,Attacker,10.0,297.0,6.75,0.0,,4.0,,83.0,6.0,,5.0,10.0,3.0,1.0,0.0
+47299,Gorosabel,29,Spain,Alaves,Defender,36.0,2864.0,6.844117,1.0,0.0,9.0,6.0,957.0,15.0,,60.0,151.0,25.0,6.0,0.0
+40419,A. Sedlar,34,Serbia,Alaves,Defender,12.0,948.0,6.745454,1.0,,4.0,1.0,402.0,2.0,,14.0,36.0,2.0,2.0,0.0
+182637,Álex Balboa,24,Equatorial Guinea,Alaves,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+122471,Jesús Owono,24,Equatorial Guinea,Alaves,Goalkeeper,35.0,360.0,7.3,,0.0,,,110.0,,,,2.0,,1.0,0.0
+347886,Félix Garreta,21,Spain,Real Betis,Defender,,,,,,,,,,,,,,,
+1584,Loren Morón,32,Spain,Real Betis,Attacker,,,,,,,,,,,,,,,
+1570,Sergio Canales,34,Spain,Real Betis,Midfielder,,,,,,,,,,,,,,,
+146,Álex Collado,26,Spain,Real Betis,Midfielder,,,,,,,,,,,,,,,
+18965,Martín Montoya,34,Spain,Real Betis,Defender,,,,,,,,,,,,,,,
+669,Y. Fékir,28,France,Real Betis,Midfielder,,,,,,,,,,,,,,,
+392455,Germán García,21,Spain,Real Betis,Goalkeeper,,,,,,,,,,,,,,,
+347887,Ginés Sorroche,21,Spain,Real Betis,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+185477,Rodri,25,Spain,Real Betis,Midfielder,29.0,1038.0,6.713793,0.0,0.0,10.0,5.0,519.0,15.0,,17.0,70.0,24.0,0.0,0.0
+305797,Enrique Fernández,22,Spain,Real Betis,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+668,N. Fekir,32,France,Real Betis,Attacker,19.0,1047.0,7.144444,1.0,2.0,18.0,9.0,548.0,30.0,,15.0,81.0,21.0,1.0,0.0
+329663,Guilherme Fernandes,24,Portugal,Real Betis,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+185202,Juan Cruz,25,Spain,Real Betis,Midfielder,5.0,71.0,6.56,0.0,,2.0,,20.0,1.0,,,7.0,4.0,0.0,0.0
+439994,Pablo Busto,20,Spain,Real Betis,Defender,2.0,42.0,6.75,0.0,,1.0,,21.0,1.0,,1.0,3.0,1.0,0.0,0.0
+351127,Xavi Pleguezuelo,22,Spain,Real Betis,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+179996,Fran Vieites,26,Spain,Real Betis,Goalkeeper,4.0,314.0,7.2,0.0,0.0,,,99.0,,,1.0,2.0,,0.0,0.0
+1847,Luiz Felipe,28,Italy,Real Betis,Defender,4.0,360.0,6.875,0.0,,2.0,,167.0,1.0,,7.0,10.0,,1.0,0.0
+133185,J. Cardoso,24,USA,Real Betis,Midfielder,17.0,1332.0,7.123529,1.0,2.0,10.0,3.0,633.0,8.0,,48.0,116.0,11.0,3.0,0.0
+47579,E. Ávila,31,Argentina,Real Betis,Attacker,6.0,301.0,6.894117,1.0,3.0,19.0,6.0,279.0,21.0,,3.0,38.0,5.0,3.0,0.0
+286084,Sergi Altimira,24,Spain,Real Betis,Midfielder,14.0,563.0,6.691666,1.0,0.0,3.0,2.0,314.0,4.0,,15.0,31.0,6.0,1.0,0.0
+46835,J. Harper,29,Scotland,Getafe,Attacker,,,,,,,,,,,,,,,
+755,Jaime Seoane,28,Spain,Getafe,Midfielder,,,,,,,,,,,,,,,
+47408,J. Silva,31,Argentina,Getafe,Defender,,,,,,,,,,,,,,,
+47540,Ángel Algobia,26,Spain,Getafe,Midfielder,,,,,,,,,,,,,,,
+47452,E. Cabaco,30,Uruguay,Getafe,Defender,,,,,,,,,,,,,,,
+198558,Sergio Gimeno,23,Spain,Getafe,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+439616,Yassin Tallal,20,Morocco,Getafe,Midfielder,1.0,2.0,6.3,0.0,,,,2.0,,,,1.0,,0.0,0.0
+348885,Jeremy Jorge,22,Spain,Getafe,Midfielder,1.0,1.0,6.2,0.0,,,,,,,,,,0.0,0.0
+194782,Facu Esnáider,24,Spain,Getafe,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+184617,Diego López,24,Spain,Getafe,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+47416,Óscar Rodríguez,27,Spain,Getafe,Midfielder,24.0,961.0,6.85,2.0,1.0,24.0,10.0,421.0,21.0,,24.0,63.0,14.0,9.0,0.0
+162028,Juanmi Latasa,24,Spain,Getafe,Attacker,32.0,1551.0,6.790322,2.0,0.0,36.0,15.0,361.0,19.0,,9.0,196.0,6.0,6.0,0.0
+2671,Jaime Mata,37,Spain,Getafe,Attacker,35.0,1791.0,6.727272,5.0,1.0,24.0,12.0,472.0,18.0,,25.0,107.0,8.0,9.0,0.0
+439414,Alejandro Herranz,21,Spain,Getafe,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+333373,Gorka Rivera,21,Spain,Getafe,Defender,1.0,2.0,6.7,0.0,,,,5.0,,,,,,0.0,0.0
+454491,Djordjije Medenica,19,Czechia,Getafe,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+432080,Jorge Benito,19,Spain,Getafe,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+162030,Jordi Martín,24,Spain,Getafe,Defender,13.0,572.0,6.508333,0.0,0.0,5.0,3.0,211.0,7.0,,16.0,40.0,7.0,1.0,0.0
+2824,N. Maksimović,30,Serbia,Getafe,Midfielder,37.0,3272.0,6.945945,4.0,0.0,28.0,15.0,1023.0,20.0,,65.0,155.0,7.0,4.0,0.0
+47520,Portu,33,Spain,Getafe,Attacker,3.0,94.0,6.766666,0.0,,1.0,1.0,21.0,2.0,,5.0,6.0,,1.0,0.0
+18949,Oriol Romeu,34,Spain,Girona,Midfielder,,,,,,,,,,,,,,,
+332217,Matas,23,Spain,Girona,Goalkeeper,,,,,,,,,,,,,,,
+323815,Oscar Ureña,22,Spain,Girona,Attacker,,,,,,,,,,,,,,,
+263530,Pau Victor,24,Spain,Girona,Attacker,,,,,,,,,,,,,,,
+339105,Joel Roca,20,Spain,Girona,Midfielder,,,,,,,,,,,,,,,
+332219,Biel Farres,23,Spain,Girona,Defender,,,,,,,,,,,,,,,
+414409,J. Arango,18,Venezuela,Girona,Midfielder,,,,,,,,,,,,,,,
+388057,Alex Almansa,22,Spain,Girona,Attacker,,,,,,,,,,,,,,,
+392305,J. Arango,19,Venezuela,Girona,Attacker,,,,,,,,,,,,,,,
+47515,Borja García,34,Spain,Girona,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+349046,Carles Garrido,21,Spain,Girona,Attacker,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+286074,Eric Monjonell,24,Spain,Girona,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+263529,I. Kebe,25,Mali,Girona,Midfielder,2.0,7.0,6.45,0.0,,,,8.0,,,1.0,6.0,,1.0,0.0
+327628,Ricard Artero,22,Spain,Girona,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+389600,Antonino,21,Spain,Girona,Attacker,3.0,30.0,6.8,0.0,0.0,,,10.0,,,1.0,4.0,1.0,0.0,0.0
+47514,Valery,26,Spain,Girona,Defender,27.0,484.0,6.64,2.0,0.0,5.0,2.0,198.0,6.0,,11.0,33.0,7.0,1.0,0.0
+162533,Toni Fuidias,24,Spain,Girona,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+46782,Manu Vallejo,28,Spain,Girona,Attacker,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+47492,Toni Villa,30,Spain,Girona,Attacker,2.0,11.0,6.45,0.0,,1.0,1.0,8.0,,,,1.0,,0.0,0.0
+402281,Silvi,20,Spain,Girona,Midfielder,1.0,0.0,6.7,0.0,,,,5.0,,,2.0,2.0,,0.0,0.0
+634,David Silva,37,Spain,Real Sociedad,Midfielder,,,,,,,,,,,,,,,
+47297,Andoni Zubiaurre,29,Spain,Real Sociedad,Goalkeeper,,,,,,,,,,,,,,,
+203426,J. Gómez,22,USA,Real Sociedad,Defender,,,,,,,,,,,,,,,
+353634,A. Lebarbier,21,France,Real Sociedad,Midfielder,,,,,,,,,,,,,,,
+47322,Martín Merquelanz,30,Spain,Real Sociedad,Midfielder,,,,,,,,,,,,,,,
+182664,Gaizka Ayesa,24,Spain,Real Sociedad,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+381599,Rupérez,22,Spain,Real Sociedad,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+287652,Jon Magunazelaia,24,Spain,Real Sociedad,Midfielder,5.0,119.0,6.78,0.0,,3.0,,42.0,1.0,,6.0,12.0,2.0,0.0,0.0
+287653,Alberto Dadie,23,Spain,Real Sociedad,Attacker,1.0,27.0,6.3,0.0,,,,6.0,,,1.0,1.0,,0.0,0.0
+37938,S. Becker,30,Suriname,Real Sociedad,Attacker,15.0,772.0,6.866666,2.0,2.0,17.0,10.0,195.0,8.0,,2.0,16.0,4.0,1.0,0.0
+47301,Robin Le Normand,29,Spain,Real Sociedad,Defender,29.0,2473.0,6.996551,2.0,0.0,8.0,5.0,1762.0,3.0,53.0,30.0,163.0,1.0,13.0,0.0
+47306,Álex Sola,26,Spain,Real Sociedad,Midfielder,2.0,28.0,6.844827,0.0,3.0,18.0,7.0,305.0,27.0,,27.0,113.0,42.0,0.0,0.0
+84086,Robert Navarro,23,Spain,Real Sociedad,Midfielder,0.0,0.0,6.775,0.0,1.0,24.0,9.0,629.0,41.0,,46.0,139.0,54.0,0.0,0.0
+47299,Gorosabel,29,Spain,Real Sociedad,Defender,0.0,0.0,6.844117,0.0,0.0,9.0,6.0,957.0,15.0,,60.0,151.0,25.0,0.0,0.0
+2449,Y. Herrera,27,Venezuela,Real Sociedad,Midfielder,30.0,2120.0,7.086206,5.0,0.0,40.0,18.0,1098.0,19.0,,65.0,208.0,22.0,9.0,0.0
+183748,Jon Karrikaburu,23,Spain,Real Sociedad,Attacker,0.0,0.0,6.2,0.0,,,,4.0,,,,,,0.0,0.0
+46808,Carlos Fernández,29,Spain,Real Sociedad,Attacker,17.0,411.0,6.65,2.0,1.0,8.0,4.0,82.0,1.0,,11.0,33.0,3.0,3.0,0.0
+47317,Barrenetxea,24,Spain,Real Sociedad,Attacker,30.0,1446.0,6.785714,4.0,1.0,29.0,12.0,501.0,14.0,,32.0,106.0,38.0,1.0,0.0
+47323,Mikel Oyarzabal,28,Spain,Real Sociedad,Attacker,34.0,2158.0,6.815151,9.0,3.0,27.0,19.0,493.0,21.0,,23.0,78.0,9.0,3.0,0.0
+47440,Brais Méndez,28,Spain,Real Sociedad,Midfielder,33.0,2419.0,7.23125,5.0,6.0,43.0,17.0,1128.0,41.0,,41.0,145.0,23.0,7.0,0.0
+47265,Jorge Molina,41,Spain,Granada CF,Attacker,,,,,,,,,,,,,,,
+182164,Pepe Sánchez,25,Spain,Granada CF,Defender,,,,,,,,,,,,,,,
+47468,Rochina,33,Spain,Granada CF,Midfielder,,,,,,,,,,,,,,,
+182166,Isma Ruiz,24,Spain,Granada CF,Midfielder,,,,,,,,,,,,,,,
+46677,Víctor Díaz,36,Spain,Granada CF,Defender,4.0,161.0,6.275,0.0,,,,69.0,,,5.0,9.0,1.0,1.0,0.0
+47041,Alberto Perea,34,Spain,Granada CF,Attacker,2.0,0.0,6.7,0.0,,,,6.0,1.0,,,2.0,,0.0,0.0
+104836,Adrián López,26,Spain,Granada CF,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+436202,E. Bello,21,Nigeria,Granada CF,Attacker,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+306183,L. Sangaré,24,Côte d'Ivoire,Granada CF,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+46090,N. Petrović,26,Serbia,Granada CF,Midfielder,10.0,148.0,6.57,0.0,,1.0,1.0,78.0,2.0,,5.0,11.0,3.0,0.0,0.0
+291146,Mario González,21,Spain,Granada CF,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+47063,Alberto Soro,26,Spain,Granada CF,Midfielder,1.0,7.0,6.7,0.0,,,,3.0,1.0,,,1.0,,0.0,0.0
+162587,Miki Bosch,24,Spain,Granada CF,Defender,1.0,25.0,6.3,0.0,,,,14.0,,,1.0,1.0,,0.0,0.0
+47199,Y. Bodiger,30,France,Granada CF,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+190530,Pablo Sáenz,24,Spain,Granada CF,Attacker,1.0,18.0,6.9,0.0,0.0,,,6.0,,,3.0,4.0,,0.0,0.0
+46689,Antonio Puertas,33,Spain,Granada CF,Midfielder,27.0,717.0,6.484,0.0,2.0,14.0,5.0,185.0,10.0,,12.0,52.0,15.0,3.0,1.0
+403498,Sergio Rodelas,21,Spain,Granada CF,Attacker,3.0,123.0,6.766666,0.0,1.0,,,26.0,2.0,,3.0,5.0,1.0,0.0,0.0
+122756,Sergio Ruiz,31,Spain,Granada CF,Midfielder,35.0,2503.0,6.817142,0.0,4.0,7.0,1.0,1257.0,12.0,,83.0,203.0,23.0,9.0,0.0
+46682,Carlos Neva,29,Spain,Granada CF,Defender,36.0,3154.0,6.65,0.0,2.0,2.0,,1263.0,20.0,,31.0,110.0,7.0,4.0,0.0
+116909,Marc Martínez,35,Spain,Granada CF,Goalkeeper,3.0,270.0,6.9,0.0,0.0,,,89.0,,,,,,0.0,0.0
+46910,Iván Martos,28,Spain,Almeria,Defender,,,,,,,,,,,,,,,
+67902,C. Olivera,23,Uruguay,Almeria,Attacker,,,,,,,,,,,,,,,
+161931,Arnau Solà,22,Spain,Almeria,Defender,,,,,,,,,,,,,,,
+46919,César de la Hoz,33,Spain,Almeria,Midfielder,,,,,,,,,,,,,,,
+194597,Miguel Peñalver,24,Spain,Almeria,Defender,,,,,,,,,,,,,,,
+387530,Carlos Ballestero García,21,Spain,Almeria,Defender,,,,,,,,,,,,,,,
+47554,Adri Embarba,33,Spain,Almeria,Attacker,36.0,2485.0,6.880555,3.0,2.0,45.0,25.0,732.0,53.0,,55.0,166.0,46.0,5.0,0.0
+2679,Dyego Sousa,36,Portugal,Almeria,Attacker,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+46870,Diego Mariño,35,Spain,Almeria,Goalkeeper,1.0,90.0,6.900000,0.0,,,,21.0,,,,,,0.0,0.0
+344745,Rachad Fettal Dhimi,20,Morocco,Almeria,Attacker,1.0,16.0,6.700000,0.0,,1.0,,5.0,1.0,,1.0,2.0,,0.0,0.0
+162033,Sergio Arribas,24,Spain,Almeria,Midfielder,34.0,2053.0,6.973529,9.0,4.0,46.0,22.0,678.0,42.0,,32.0,110.0,16.0,1.0,0.0
+47576,Melero,31,Spain,Almeria,Midfielder,28.0,1093.0,6.557142,1.0,1.0,13.0,4.0,456.0,11.0,,14.0,57.0,7.0,3.0,0.0
+310609,Gui,23,Portugal,Almeria,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+6065,L. Robertone,28,Argentina,Almeria,Midfielder,33.0,2391.0,7.118181,0.0,5.0,30.0,13.0,1281.0,34.0,,61.0,162.0,8.0,11.0,0.0
+129,Chumi,26,Spain,Almeria,Defender,31.0,2431.0,6.606451,0.0,1.0,4.0,1.0,1176.0,4.0,,34.0,90.0,5.0,4.0,0.0
+437600,Paco Sanz,21,Spain,Almeria,Defender,1.0,23.0,6.200000,0.0,0.0,,,10.0,,,,1.0,,0.0,0.0
+20660,A. Radovanović,32,Serbia,Almeria,Defender,9.0,572.0,6.822222,0.0,0.0,,,196.0,1.0,,8.0,24.0,,2.0,0.0
+914,Álex Centelles,26,Spain,Almeria,Defender,14.0,980.0,6.642857,0.0,1.0,2.0,1.0,410.0,11.0,,11.0,43.0,4.0,2.0,0.0
+354550,Bruno Iribarne,21,Spain,Almeria,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+46904,Fernando Martínez,35,Spain,Almeria,Goalkeeper,4.0,360.0,6.850000,0.0,0.0,,,131.0,,,,2.0,,0.0,0.0
+276995,F. Mwepu,25,Zambia,Cadiz,Attacker,,,,,,,,,,,,,,,
+360382,Adrián Salguero,22,Spain,Cadiz,Defender,,,,,,,,,,,,,,,
+337015,Adrián Nieto,22,Spain,Cadiz,Defender,,,,,,,,,,,,,,,
+385441,Julio Cabrera,22,Spain,Cadiz,Defender,,,,,,,,,,,,,,,
+46772,José Mari,37,Spain,Cadiz,Midfielder,3.0,11.0,6.700000,0.0,,,,20.0,2.0,,2.0,3.0,,1.0,0.0
+192024,L. Spatz,24,Argentina,Cadiz,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+327552,Nando,22,Spain,Cadiz,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+386490,A. Njalla,22,Cameroon,Cadiz,Attacker,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+438293,Alex Morata,19,Spain,Cadiz,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+47495,Sergi Guardiola,34,Spain,Cadiz,Attacker,22.0,474.0,6.645454,1.0,1.0,10.0,5.0,190.0,4.0,,10.0,44.0,7.0,1.0,0.0
+14444,M. Mbaye,27,Senegal,Cadiz,Defender,4.0,286.0,6.800000,0.0,,1.0,1.0,83.0,,,6.0,15.0,,2.0,0.0
+46849,Javi Hernández,27,Spain,Cadiz,Defender,30.0,2516.0,6.765517,1.0,2.0,19.0,8.0,968.0,33.0,,43.0,106.0,13.0,10.0,0.0
+386491,José de la Rosa,21,Spain,Cadiz,Attacker,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+456612,Borja Vazquez,20,Spain,Cadiz,Attacker,1.0,3.0,,0.0,0.0,,,1.0,1.0,,1.0,1.0,,0.0,0.0
+47471,Roger,34,Spain,Cadiz,Attacker,23.0,1369.0,6.917391,2.0,3.0,28.0,12.0,332.0,11.0,,12.0,61.0,4.0,3.0,0.0
+937,Rubén Sobrino,33,Spain,Cadiz,Attacker,32.0,1648.0,6.631250,0.0,1.0,12.0,3.0,497.0,22.0,,52.0,121.0,16.0,8.0,1.0
+46691,Fede San Emeterio,28,Spain,Cadiz,Midfielder,4.0,155.0,6.550000,1.0,,1.0,1.0,50.0,1.0,,3.0,9.0,,1.0,1.0
+310683,Álvaro Bastida,21,Spain,Cadiz,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+47485,Rubén Alcaraz,34,Spain,Cadiz,Midfielder,36.0,3141.0,6.961111,3.0,1.0,35.0,12.0,1523.0,22.0,,98.0,225.0,10.0,14.0,0.0
+47307,Joseba Zaldúa,33,Spain,Cadiz,Defender,13.0,709.0,6.583333,0.0,0.0,1.0,,186.0,5.0,,20.0,36.0,2.0,3.0,0.0
+289788,Yoel Ramírez,23,Spain,Osasuna,Goalkeeper,,,,,,,,,,,,,,,
+46653,David García,31,Spain,Osasuna,Defender,27.0,2336.0,6.996296,0.0,1.0,14.0,2.0,1325.0,5.0,40.0,29.0,137.0,3.0,5.0,0.0
+47419,José Arnáiz,30,Spain,Osasuna,Attacker,26.0,921.0,6.786956,2.0,1.0,20.0,9.0,270.0,14.0,,14.0,54.0,10.0,3.0,0.0
+46652,Unai García,33,Spain,Osasuna,Defender,9.0,559.0,6.511111,1.0,0.0,2.0,1.0,194.0,1.0,,12.0,17.0,,5.0,0.0
+47361,D. Brašanac,33,Serbia,Osasuna,Midfielder,2.0,46.0,6.500000,0.0,,,,14.0,1.0,,1.0,2.0,,0.0,0.0
+47391,Rubén Peña,34,Spain,Osasuna,Defender,29.0,2105.0,6.782758,0.0,2.0,11.0,5.0,691.0,28.0,,46.0,119.0,34.0,3.0,0.0
+421044,Íñigo Arguibide,20,Spain,Osasuna,Defender,1.0,16.0,6.200000,0.0,,,,3.0,,,1.0,2.0,,0.0,0.0
+197799,Xabi Huarte,24,Spain,Osasuna,Midfielder,1.0,8.0,6.300000,0.0,,,,2.0,,,,,,0.0,0.0
+184609,Jorge Moreno,24,Spain,Osasuna,Defender,1.0,13.0,6.300000,0.0,,,,6.0,,,,1.0,,0.0,0.0
+46660,Javi Martínez,26,Spain,Osasuna,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+182657,Pablo Valencia,24,Spain,Osasuna,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+64268,J. Mojica,33,Colombia,Osasuna,Defender,30.0,2040.0,6.724137,0.0,3.0,10.0,1.0,904.0,25.0,,30.0,80.0,17.0,1.0,0.0
+139001,Pablo Ibáñez,27,Spain,Osasuna,Midfielder,33.0,1140.0,6.662500,1.0,2.0,21.0,7.0,434.0,12.0,,18.0,77.0,7.0,5.0,0.0
+47396,Kike García,36,Spain,Osasuna,Attacker,0.0,0.0,6.815625,0.0,2.0,51.0,26.0,289.0,18.0,,8.0,109.0,15.0,0.0,0.0
+46657,Nacho Vidal,30,Spain,Osasuna,Defender,7.0,89.0,6.637500,1.0,0.0,6.0,3.0,159.0,3.0,,12.0,30.0,2.0,0.0,0.0
+146751,Raúl García,25,Spain,Osasuna,Attacker,37.0,1373.0,6.682857,6.0,1.0,27.0,12.0,294.0,10.0,,10.0,78.0,6.0,4.0,0.0
+46667,Kike Barja,28,Spain,Osasuna,Attacker,16.0,293.0,6.560000,0.0,,3.0,2.0,91.0,5.0,,6.0,24.0,11.0,3.0,0.0
+381197,Asier Osambela,21,Spain,Osasuna,Midfielder,3.0,9.0,6.700000,,,,,5.0,,,2.0,4.0,,0.0,0.0
+46658,Rubén García,32,Spain,Osasuna,Midfielder,30.0,1549.0,6.993103,3.0,2.0,21.0,10.0,665.0,31.0,,31.0,106.0,18.0,1.0,0.0
+67939,Aimar Oroz,24,Spain,Osasuna,Midfielder,33.0,2350.0,6.851515,2.0,1.0,18.0,6.0,1008.0,26.0,,43.0,131.0,25.0,3.0,0.0
+107207,Mario Hernández,24,Spain,Rayo Vallecano,Defender,,,,,,,,,,,,,,,
+47550,Mario Suárez,36,Spain,Rayo Vallecano,Defender,,,,,,,,,,,,,,,
+46914,E. Saveljich,34,Montenegro,Rayo Vallecano,Defender,,,,,,,,,,,,,,,
+47556,Sergio Moreno,26,Spain,Rayo Vallecano,Attacker,,,,,,,,,,,,,,,
+288144,Mario Ramos Fernández,21,Spain,Rayo Vallecano,Goalkeeper,,,,,,,,,,,,,,,
+46775,Salvi,34,Spain,Rayo Vallecano,Midfielder,1.0,27.0,6.200000,0.0,,,,12.0,,,,2.0,1.0,0.0,0.0
+377197,Pablo Muñoz,22,Spain,Rayo Vallecano,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+47536,Martín Pascual,26,Spain,Rayo Vallecano,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+47551,Raúl de Tomás,31,Spain,Rayo Vallecano,Attacker,25.0,1277.0,6.700000,1.0,2.0,27.0,12.0,258.0,8.0,,9.0,78.0,20.0,5.0,0.0
+46654,Aridane,36,Spain,Rayo Vallecano,Defender,19.0,1691.0,6.847368,0.0,0.0,4.0,,783.0,3.0,,10.0,58.0,1.0,3.0,0.0
+47529,Miguel Ángel Morro,25,Spain,Rayo Vallecano,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+184609,Jorge Moreno,24,Spain,Rayo Vallecano,Defender,0.0,0.0,6.300000,0.0,,,,6.0,,,,1.0,,0.0,0.0
+47209,Andrés Martín,26,Spain,Rayo Vallecano,Attacker,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+47527,S. Dimitrievski,32,North Macedonia,Rayo Vallecano,Goalkeeper,37.0,3330.0,6.951351,0.0,0.0,,,1025.0,2.0,,1.0,11.0,1.0,2.0,0.0
+46803,Joni Montiel,27,Spain,Rayo Vallecano,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+128582,Jorge de Frutos,28,Spain,Rayo Vallecano,Attacker,36.0,1540.0,6.602777,2.0,0.0,23.0,11.0,419.0,17.0,,19.0,73.0,15.0,1.0,0.0
+52,Sergio Camello,24,Spain,Rayo Vallecano,Attacker,31.0,1668.0,6.674193,3.0,1.0,21.0,13.0,372.0,20.0,,16.0,59.0,16.0,3.0,0.0
+333378,Diego Méndez,22,Spain,Rayo Vallecano,Midfielder,14.0,9.0,6.900000,,,,,2.0,,,1.0,2.0,,0.0,0.0
+47557,Ó. Trejo,37,Argentina,Rayo Vallecano,Midfielder,31.0,1383.0,6.564516,0.0,0.0,11.0,3.0,747.0,23.0,,27.0,115.0,34.0,4.0,1.0
+47543,Álvaro García,33,Spain,Rayo Vallecano,Midfielder,32.0,2493.0,6.940625,6.0,1.0,37.0,17.0,687.0,39.0,,34.0,81.0,10.0,8.0,1.0
+170541,Miquel Llabrés,25,Spain,Mallorca,Midfielder,,,,,,,,,,,,,,,
+127377,B. Garay,25,Argentina,Mallorca,Defender,,,,,,,,,,,,,,,
+386487,Luis Montiel,21,Spain,Mallorca,Midfielder,,,,,,,,,,,,,,,
+185715,Josep Gayá,25,Spain,Mallorca,Defender,,,,,,,,,,,,,,,
+6048,B. Cufré,29,Argentina,Mallorca,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+371944,Carlos Sogorb,20,Spain,Mallorca,Defender,,,,,,,,,,,,,,,
+289826,Alex,21,Spain,Mallorca,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+208055,Miguel Martín,24,Spain,Mallorca,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+335426,Pau Mascaró,21,Spain,Mallorca,Attacker,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+440735,Yuzún Ley,21,Spain,Mallorca,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+350073,Marcos Fernández,22,Spain,Mallorca,Defender,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+104793,A. Ndiaye,29,Senegal,Mallorca,Attacker,15.0,386.0,6.535714,0.0,,7.0,3.0,105.0,3.0,,9.0,30.0,8.0,2.0,0.0
+237252,Pere García,23,Spain,Mallorca,Goalkeeper,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+333439,Rubén Quintanilla,23,Spain,Mallorca,Midfielder,0.0,0.0,,0.0,,,,,,,,,,0.0,0.0
+1687,Jaume Costa,37,Spain,Mallorca,Defender,30.0,1683.0,6.676666,0.0,1.0,5.0,2.0,585.0,19.0,,37.0,80.0,8.0,7.0,0.0
+46739,I. Baba,29,Ghana,Mallorca,Midfielder,0.0,0.0,6.688000,0.0,,6.0,2.0,648.0,6.0,,46.0,124.0,14.0,0.0,0.0
+293604,Javi Llabrés,23,Spain,Mallorca,Attacker,16.0,233.0,6.653333,1.0,0.0,6.0,4.0,76.0,5.0,,3.0,11.0,5.0,1.0,0.0
+46751,Abdón Prats,33,Spain,Mallorca,Attacker,34.0,1255.0,6.788235,6.0,1.0,25.0,14.0,233.0,14.0,,7.0,72.0,8.0,3.0,0.0
+2001,C. Larin,30,Canada,Mallorca,Attacker,37.0,1830.0,6.654285,3.0,2.0,59.0,26.0,284.0,11.0,,17.0,148.0,14.0,8.0,0.0
+190485,Samú Costa,25,Portugal,Mallorca,Midfielder,37.0,2305.0,6.890909,1.0,1.0,16.0,3.0,1058.0,13.0,,91.0,213.0,12.0,8.0,0.0
